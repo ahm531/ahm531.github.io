@@ -75,11 +75,11 @@ permalink: /resume.html
           <div class="exp-position">Project Coordinator | Research Data Management, Training &amp; Outreach</div>
           <div class="exp-description">
             <ul>
-              <li>Coordinate <strong>outreach, training, user engagement, and support</strong> for FAIRmat and the NOMAD research data infrastructure.</li>
-              <li>Develop and deliver <strong>RDM training, workshops, tutorials, and learning resources</strong>, promoting FAIR data practices and NOMAD adoption.</li>
-              <li>Build collaborations with <strong>research consortia, universities, and infrastructure initiatives</strong> to integrate FAIR data practices into research workflows.</li>
-              <li>Contributed to the <strong>coordination and strategic development of the FAIRmat II proposal</strong>, including proposal preparation and shaping activities in outreach, training, user support, and interconnectivity.</li>
-              <li>Prepared FAIRmat’s successful <strong>European Digital Skills Awards 2026 – Digital Upskilling @ Work</strong> application and represented the project at the award ceremony in Brussels.</li>
+              <li>Coordinate outreach, training, user engagement, and support for FAIRmat and the NOMAD research data infrastructure.</li>
+              <li>Develop and deliver RDM training, workshops, tutorials, and learning resources, promoting FAIR data practices and NOMAD adoption.</li>
+              <li>Build collaborations with research consortia, universities, and infrastructure initiatives to integrate FAIR data practices into research workflows.</li>
+              <li>Contributed to the coordination and strategic development of the FAIRmat II proposal, including proposal preparation and shaping activities in outreach, training, user support, and interconnectivity.</li>
+              <li>Prepared FAIRmat’s successful European Digital Skills Awards 2026 – Digital Upskilling @ Work application and represented the project at the award ceremony in Brussels.</li>
             </ul>
           </div>
         </div>
@@ -98,9 +98,9 @@ permalink: /resume.html
           <div class="exp-position">Postdoctoral researcher</div>
           <div class="exp-description">
             <ul>
-              <li>Investigated <strong>molecular doping and electronic structure in organic semiconductors</strong>, with a focus on doping mechanisms, charge carriers, and work-function modification.</li>
-              <li>Applied <strong>photoelectron, optical, and Raman spectroscopy</strong>, complemented by collaborative theoretical studies, to correlate molecular interactions with electronic and optical properties.</li>
-              <li>Contributed to the <strong>development, setup, and performance evaluation of a new beamline and experimental endstation at BESSY II</strong>.</li>
+              <li>Investigated molecular doping and electronic structure in organic semiconductors, with a focus on doping mechanisms, charge carriers, and work-function modification.</li>
+              <li>Applied photoelectron, optical, and Raman spectroscopy, complemented by collaborative theoretical studies, to correlate molecular interactions with electronic and optical properties.</li>
+              <li>Contributed to the development, setup, and performance evaluation of a new beamline and experimental endstation at BESSY II.</li>
             </ul>
           </div>
         </div>
@@ -119,7 +119,7 @@ permalink: /resume.html
           <div class="exp-position">Postdoctoral researcher</div>
           <div class="exp-description">
             <ul>
-              <li>Investigated <strong>molecular doping mechanisms and electronic structure in organic semiconductors</strong> using photoelectron spectroscopy, with a focus on doping-induced changes in energy levels, work function, and charge-carrier formation.</li>
+              <li>Investigated molecular doping mechanisms and electronic structure in organic semiconductors using photoelectron spectroscopy, with a focus on doping-induced changes in energy levels, work function, and charge-carrier formation.</li>
             </ul>
           </div>
         </div>
@@ -138,9 +138,9 @@ permalink: /resume.html
           <div class="exp-position">Characterization equipment specialist</div>
           <div class="exp-description">
             <ul>
-              <li>Managed the <strong>operation, maintenance, calibration, and troubleshooting of materials-characterization equipment</strong>, ensuring reliable instrument performance and research continuity.</li>
-              <li>Provided <strong>hands-on technical support and training</strong> to students and researchers in instrument operation, measurement protocols, and data acquisition.</li>
-              <li>Supported researchers in <strong>experimental planning and characterization workflows</strong> for materials and device research.</li>
+              <li>Managed the operation, maintenance, calibration, and troubleshooting of materials-characterization equipment, ensuring reliable instrument performance and research continuity.</li>
+              <li>Provided hands-on technical support and training to students and researchers in instrument operation, measurement protocols, and data acquisition.</li>
+              <li>Supported researchers in experimental planning and characterization workflows for materials and device research.</li>
             </ul>
           </div>
         </div>
@@ -178,7 +178,7 @@ permalink: /resume.html
           <div class="exp-institute">PhD. project with Boeing Research and Technology at KAUST | Thuwal, KSA</div>
           <div class="exp-group">May 2013 - May 2014</div>
           <div class="exp-position">Research advisors: Prof. Aram Amassian / Dr. Minas Tanielian</div>
-          <div class="exp-description">Developed <strong>intercalated graphite with electrical conductivity exceeding that of copper</strong>, targeting lightweight composite conductor applications.</div>
+          <div class="exp-description">Developed intercalated graphite with electrical conductivity exceeding that of copper, targeting lightweight composite conductor applications.</div>
         </div>
       </div>
 
@@ -191,7 +191,7 @@ permalink: /resume.html
           <div class="exp-institute">Internship at Imperial College | London, UK</div>
           <div class="exp-group">April - May 2012</div>
           <div class="exp-position">Research advisors: Prof. Norbert Klein / Prof. Cecilia Mattevi</div>
-          <div class="exp-description">Investigated and optimized <strong>graphene synthesis using chemical vapour deposition (CVD) and solution-based chemical routes</strong>.</div>
+          <div class="exp-description">Investigated and optimized graphene synthesis using chemical vapour deposition (CVD) and solution-based chemical routes.</div>
         </div>
       </div>
 
@@ -204,7 +204,7 @@ permalink: /resume.html
           <div class="exp-institute">Directed research project at KAUST | Thuwal, KSA</div>
           <div class="exp-group">Sept 2010 - June 2011</div>
           <div class="exp-position">Research advisor: Prof. Aram Amassian</div>
-          <div class="exp-description">Optimized <strong>ultrathin diamond-like carbon (DLC) deposition using filtered cathodic vacuum arc (FCVA)</strong> for protective coatings in magnetic data-storage applications.</div>
+          <div class="exp-description">Optimized ultrathin diamond-like carbon (DLC) deposition using filtered cathodic vacuum arc (FCVA) for protective coatings in magnetic data-storage applications.</div>
         </div>
       </div>
 
@@ -217,7 +217,7 @@ permalink: /resume.html
           <div class="exp-institute">Internship at the University of California, Berkeley (UCB) | California, USA</div>
           <div class="exp-group">June - Aug 2009 and Aug - Sept 2010</div>
           <div class="exp-position">Research advisor: Prof. Paulo Monteiro</div>
-          <div class="exp-description">Developed <strong>geopolymers containing 80% Saudi natural pozzolan</strong>, achieving compressive strengths of up to <strong>70 MPa</strong> for sustainable construction materials.</div>
+          <div class="exp-description">Developed geopolymers containing 80% Saudi natural pozzolan, achieving compressive strengths of up to 70 MPa for sustainable construction materials.</div>
         </div>
       </div>
 
@@ -230,7 +230,7 @@ permalink: /resume.html
           <div class="exp-institute">Internship at the University of Illinois at Urbana-Champaign (UIUC) | Illinois, USA</div>
           <div class="exp-group">June - Sept 2008</div>
           <div class="exp-position">Research advisor: Prof. David Lange</div>
-          <div class="exp-description">Modeled <strong>formwork pressure during self-consolidating concrete (SCC) casting</strong> as a function of height and time to support large-scale casting applications.</div>
+          <div class="exp-description">Modeled formwork pressure during self-consolidating concrete (SCC) casting as a function of height and time to support large-scale casting applications.</div>
         </div>
       </div>
     </section>
@@ -258,7 +258,7 @@ permalink: /resume.html
           </div>
           <div class="exp-description">
             <ul>
-              <li>Co-authored <strong>5 peer-reviewed journal articles</strong> and delivered <strong>8 presentations at international conferences</strong>.</li>
+              <li>Co-authored 5 peer-reviewed journal articles and delivered 8 presentations at international conferences.</li>
             </ul>
           </div>
         </div>
@@ -284,7 +284,7 @@ permalink: /resume.html
       <div class="resume-item">
         <div class="exp-meta">
           <div class="exp-date">Sep 2004 – Feb 2009</div>
-          <img src="{{ '/assets/images/ju.png' | relative_url }}" alt="University of Jordan logo" class="exp-logo" />
+          <img src="{{ '/assets/images/ju.png' | relative_url }}" alt="University of Jordan logo" class="exp-logo exp-logo-jordan" />
         </div>
         <div class="exp-details">
           <div class="exp-institute">The University of Jordan | Amman, Jordan</div>

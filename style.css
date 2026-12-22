@@ -436,10 +436,6 @@ nav a:hover {
     align-items: center;
     gap: 1rem;
   }
-  .exp-meta .exp-date,
-  .exp-meta .exp-location {
-    margin-right: 1rem;
-  }
 }
 
 /* — LOGO NAVIGATOR — */
@@ -632,7 +628,8 @@ nav a:hover {
   display: flex;
   flex-direction: column;
   gap: 0.65rem;
-  align-items: flex-start;
+  align-items: center;
+  text-align: center;
 }
 
 .exp-date {
@@ -651,6 +648,10 @@ nav a:hover {
 
 .exp-logo-imperial {
   max-width: 160px;
+}
+
+.exp-logo-jordan {
+  max-width: 80px;
 }
 
 .exp-details {

@@ -12,52 +12,6 @@ permalink: /publications.html
     padding: 0 1rem;
   }
 
-  .pub-summary {
-    display: grid;
-    grid-template-columns: repeat(5, minmax(120px, 1fr));
-    gap: 0.85rem;
-    margin: 0 0 1.5rem;
-  }
-
-  .pub-summary-card {
-    background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
-    border: 1px solid #e5e7eb;
-    border-radius: 18px;
-    padding: 0.9rem 1rem;
-    box-shadow: 0 12px 28px rgba(15, 23, 42, 0.05);
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    min-height: 86px;
-  }
-
-  .pub-summary-card strong {
-    font-family: 'Oswald', sans-serif;
-    font-size: clamp(1.4rem, 2vw, 2rem);
-    line-height: 1.1;
-    color: #0f172a;
-    font-weight: 600;
-    letter-spacing: 0.02em;
-  }
-
-  .pub-summary-label {
-    display: block;
-    margin-bottom: 0.3rem;
-    color: #475569;
-    font-size: 0.78rem;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-  }
-
-  .pub-summary-total {
-    background: linear-gradient(135deg, rgba(15, 118, 110, 0.14), rgba(15, 118, 110, 0.04));
-    border-color: rgba(15, 118, 110, 0.25);
-  }
-
-  .pub-summary-total strong {
-    color: #0f766e;
-  }
-
   .pub-categories {
     display: flex;
     gap: 0.75rem;
@@ -279,10 +233,13 @@ permalink: /publications.html
   .modal h2 { padding-right: 2rem; }
 
   .modal img {
-    width: 100%;
-    max-width: 100%;
+    display: block;
+    width: auto;
+    max-width: min(100%, 480px);
     height: auto;
-    margin: 0.75rem 0 1rem;
+    max-height: min(320px, 40vh);
+    object-fit: contain;
+    margin: 0.75rem auto 1rem;
     border-radius: 14px;
     border: 1px solid #e5e7eb;
   }
@@ -313,28 +270,6 @@ permalink: /publications.html
 </style>
 
 <div class="publications-container">
-<div class="pub-summary" aria-label="Publication counts">
-  <div class="pub-summary-card pub-summary-total">
-    <span class="pub-summary-label">Total</span>
-    <strong id="pub-total-count">0</strong>
-  </div>
-  <div class="pub-summary-card">
-    <span class="pub-summary-label">Journal articles</span>
-    <strong data-count-group="journal">0</strong>
-  </div>
-  <div class="pub-summary-card">
-    <span class="pub-summary-label">Presentations</span>
-    <strong data-count-group="presentations">0</strong>
-  </div>
-  <div class="pub-summary-card">
-    <span class="pub-summary-label">Theses</span>
-    <strong data-count-group="theses">0</strong>
-  </div>
-  <div class="pub-summary-card">
-    <span class="pub-summary-label">Others</span>
-    <strong data-count-group="others">0</strong>
-  </div>
-</div>
 
 <!-- Categories -->
 <nav class="pub-categories" aria-label="Publication categories">
@@ -1318,28 +1253,6 @@ WO2018078514A1, published May 3, <strong>2018</strong>. Priority: US 62/412,659,
   document.addEventListener('DOMContentLoaded', () => {
     const categoryButtons = document.querySelectorAll('.pub-categories button');
     const sections = document.querySelectorAll('.pub-category-content');
-
-    function updatePublicationCounts() {
-      const categoryKeys = ['journal', 'presentations', 'theses', 'others'];
-      let total = 0;
-
-      categoryKeys.forEach(cat => {
-        const count = document.querySelectorAll(`.pub-category-content[data-cat="${cat}"] .publication`).length;
-        total += count;
-
-        const value = document.querySelector(`[data-count-group="${cat}"]`);
-        if (value) {
-          value.textContent = count;
-        }
-      });
-
-      const totalValue = document.getElementById('pub-total-count');
-      if (totalValue) {
-        totalValue.textContent = total;
-      }
-    }
-
-    updatePublicationCounts();
 
     function openFirstYear(section) {
       const lists = section.querySelectorAll('.pub-list');
